@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="solver">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,61 +7,78 @@
   <meta name="description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone and iPad.">
   <link rel="canonical" href="https://www.nevostruev.com/apps/little-pour-solver/">
   <link rel="icon" type="image/png" href="app-icon.png">
-  <style>
-    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #211b3e; background: #faf9ff; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-size: 1rem; line-height: 1.65; }
-    main { max-width: 720px; margin: 0 auto; padding: 64px 24px 40px; }
-    header { margin-bottom: 36px; }
-    .icon { display: block; width: 112px; height: 112px; border-radius: 25px; margin-bottom: 24px; }
-    h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; letter-spacing: -0.035em; margin: 0 0 12px; }
-    h2 { font-size: 1.2rem; line-height: 1.35; margin: 28px 0 8px; }
-    p { margin: 0 0 16px; }
-    .subtitle { font-size: 1.25rem; color: #56487d; }
-    .intro { font-size: 1.125rem; }
-    .note { background: #e0f5ee; border-radius: 16px; padding: 20px 24px; margin: 28px 0; }
-    .note p:last-child { margin-bottom: 0; }
-    a { color: #126659; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
-    a:hover { color: #03443f; }
-    a:focus-visible { outline: 3px solid #126659; outline-offset: 4px; border-radius: 2px; }
-    .meta, footer { color: #526763; font-size: 0.9375rem; }
-    footer { border-top: 1px solid #cfddda; margin-top: 40px; padding-top: 20px; }
-    nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 12px; }
-    @media (max-width: 480px) { main { padding-top: 36px; } }
-  </style>
+  <link rel="stylesheet" href="../little-pages.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.nevostruev.com/apps/little-pour-solver/">
+  <meta property="og:title" content="Little Pour Solver — Water Sort Puzzle Helper">
+  <meta property="og:description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone and iPad.">
+  <meta property="og:image" content="https://www.nevostruev.com/apps/little-pour-solver/share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Little Pour Solver showing the first move in a water sort puzzle">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Little Pour Solver — Water Sort Puzzle Helper">
+  <meta name="twitter:description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone and iPad.">
+  <meta name="twitter:image" content="https://www.nevostruev.com/apps/little-pour-solver/share.jpg">
+  <meta name="twitter:image:alt" content="Little Pour Solver showing the first move in a water sort puzzle">
 </head>
 <body>
   <main>
     <header>
-      <a href="./"><img class="icon" src="app-icon.png" alt="Little Pour Solver" width="112" height="112"></a>
+      <img class="icon" src="app-icon.png" alt="Little Pour Solver" width="96" height="96">
       <h1>Little Pour Solver</h1>
       <p class="subtitle">From a screenshot to your next pour.</p>
     </header>
-    <p class="intro">Stuck with two empty vials and a board full of mixed colors? Bring your puzzle into Little Pour Solver and try a few moves without losing your place in the game.</p>
-    <h2>Start with a screenshot</h2>
-    <p>Choose an image from Photos or Files, paste it, or share it directly to Little Pour Solver. Check the colors against the original and tap a layer in Edit to correct it.</p>
-    <h2>Follow the guide or play it your way</h2>
-    <p>In Solve, follow the arrow from the gold number to the green one. Swipe forward or back one pour at a time. You make the moves in your game. In Play, tap two vials to try a pour and undo it if you change your mind.</p>
-    <h2>What’s under the question mark?</h2>
-    <p>Explore suggests moves to uncover hidden layers. Tell the app which color appeared and it will plan from there. An exploratory route can reach a dead end. You can always step back or try a different pour.</p>
-    <p>Share a PDF of the steps you’ve taken and the remaining guide, up to the next reveal or the sorted board.</p>
+    <p class="intro">Turn a water sort screenshot into a step-by-step guide. Try moves in Little Pour Solver without losing your place in the game.</p>
+    <div class="gallery">
+      <figure class="board">
+        <a href="board.png"><img src="board.png" width="540" height="540" alt="Original puzzle with eight mixed vials and two empty ones"></a>
+        <figcaption>Original puzzle</figcaption>
+      </figure>
+      <figure>
+        <a href="solve.jpg"><img src="solve.jpg" width="660" height="1434" alt="Solve points from vial 1 to vial 9 for the first pour"></a>
+        <figcaption>First move</figcaption>
+      </figure>
+    </div>
+    <p>Choose a screenshot from Photos or Files, paste it, or share it directly to Little Pour Solver. Check the colors against the original and tap a layer in Edit to correct it.</p>
+    <h2>Solve</h2>
+    <p>Follow the arrow from the gold number to the green one. Swipe through the guide at your own pace and make the moves in your game. Export a PDF to keep the steps you’ve taken and the route ahead.</p>
+    <h2>Explore</h2>
+    <p>See a question mark? Explore suggests pours to reveal hidden colors. Enter the color you uncover to plan the next steps. If you reach a dead end, step back and try another pour.</p>
+    <h2>Play</h2>
+    <p>Tap two vials to try a pour. Undo it, add a one-layer extra vial or switch to Solve for a new plan. <a href="play.jpg">See Play with a hint</a>.</p>
     <aside class="note">
-      <p><strong>Your puzzle stays on your device.</strong> Screenshot recognition and solving run locally. No app account, ads or tracking. <a href="privacy.html">Read the privacy policy</a>.</p>
+      <p><strong>Recognition and solving run on your device.</strong> No app account, ads or tracking. <a href="privacy.html">Read the privacy policy</a>.</p>
     </aside>
-    <h2>Free play and optional lifetime access</h2>
-    <p>On iPhone and iPad, importing, editing and manual play are free. Confirm the free trial when you first choose Solve or Explore. It lasts seven days or ten successful guides on this device, whichever comes first. There’s no automatic charge.</p>
-    <p>A single purchase unlocks unlimited guides and Play hints for life. The US price is $9.99. The App Store shows your local price. To restore a purchase, open a puzzle, tap the three dots, then choose Solve access and Restore Purchases.</p>
-    <p>Requires iOS or iPadOS 17 or later. The separate Mac app includes unlimited guides and hints for free.</p>
+    <h2>Free play and lifetime access</h2>
+    <p>On iPhone and iPad with iOS or iPadOS 17 or later, you can choose how to play.</p>
+    <ul>
+      <li><strong>Free play</strong> includes importing, editing and manual pours.</li>
+      <li><strong>Free trial</strong> starts when you confirm it in Solve or Explore. It ends after 7 days or 10 successful guides on this device, whichever comes first. There’s no automatic charge.</li>
+      <li><strong>Lifetime access</strong> unlocks unlimited guides and Play hints with one purchase. The US price is $9.99. The App Store shows your local price.</li>
+    </ul>
+    <p>The separate Mac app includes unlimited guides and hints for free.</p>
     <section id="support">
-      <h2>Contact and support</h2>
-      <p>For best results, capture an upright board with four layers per vial and all rims and bottoms visible. Wait for the animation to finish and turn off Pattern Mode. If a scan misses a color, compare it with View Original and correct it in Edit.</p>
+      <h2>Questions and support</h2>
+      <details>
+        <summary>What makes a good screenshot?</summary>
+        <p>Turn off Pattern Mode and wait for the animation to finish. Capture an upright board with four layers per vial and all rims and bottoms visible. You can also <a href="board.png">save this sample puzzle</a> and try it in the app.</p>
+      </details>
+      <details>
+        <summary>How do I fix a missed color?</summary>
+        <p>Open the three-dot menu and choose View Original to compare the board with your screenshot. Tap Edit, then tap the layer to change it.</p>
+      </details>
+      <details>
+        <summary>How do I restore lifetime access?</summary>
+        <p>Open a puzzle, tap the three dots and choose Solve access → Restore Purchases.</p>
+      </details>
       <p>For help or privacy requests, email <a href="mailto:little-pour-solver@nevostruev.com">little-pour-solver@nevostruev.com</a>. A screenshot is optional. Crop out anything private first.</p>
     </section>
     <footer>
       <nav aria-label="Footer">
-        <a href="./">About Little Pour Solver</a>
         <a href="privacy.html">Privacy policy</a>
-        <a href="./#support">Contact &amp; support</a>
+        <a href="#support">Contact &amp; support</a>
       </nav>
       <p>Little Pour Solver by Ivan Nevostruev</p>
     </footer>

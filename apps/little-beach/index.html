@@ -4,78 +4,79 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little Beach — Your Beach Brief</title>
-  <meta name="description" content="Weather, UV, sunset, buoy water temperatures, tides, local alerts, and beach check-ins for iPhone.">
+  <meta name="description" content="Check the wind, UV, tides and water temperature, then track your beach days in a private calendar on iPhone.">
   <link rel="canonical" href="https://www.nevostruev.com/apps/little-beach/">
   <link rel="icon" type="image/png" href="app-icon.png">
-  <style>
-    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #193b43; background: #faf7f0; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-size: 1rem; line-height: 1.65; }
-    main { max-width: 720px; margin: 0 auto; padding: 64px 24px 40px; }
-    header { margin-bottom: 36px; }
-    .icon { display: block; width: 112px; height: 112px; border-radius: 25px; margin-bottom: 24px; }
-    h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; letter-spacing: -0.035em; margin: 0 0 12px; }
-    h2 { font-size: 1.2rem; line-height: 1.35; margin: 28px 0 8px; }
-    p { margin: 0 0 16px; }
-    .subtitle { font-size: 1.25rem; color: #456461; }
-    .app-store-link { display: inline-block; margin-top: 12px; vertical-align: top; }
-    .app-store-link img { display: block; width: auto; height: 48px; }
-    .intro { font-size: 1.125rem; }
-    .note { background: #ffead2; border-radius: 16px; padding: 20px 24px; margin: 28px 0; }
-    .note p:last-child { margin-bottom: 0; }
-    a { color: #1f6e87; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
-    a:hover { color: #03443f; }
-    a:focus-visible { outline: 3px solid #1f6e87; outline-offset: 4px; border-radius: 2px; }
-    .meta, footer { color: #526763; font-size: 0.9375rem; }
-    footer { border-top: 1px solid #cfddda; margin-top: 40px; padding-top: 20px; }
-    nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 12px; }
-    @media (max-width: 480px) { main { padding-top: 36px; } }
-  </style>
+  <link rel="stylesheet" href="../little-pages.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.nevostruev.com/apps/little-beach/">
+  <meta property="og:title" content="Little Beach — Your Beach Brief">
+  <meta property="og:description" content="Check the wind, UV, tides and water temperature, then track your beach days in a private calendar on iPhone.">
+  <meta property="og:image" content="https://www.nevostruev.com/apps/little-beach/share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Little Beach showing sample conditions for Long Beach">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Little Beach — Your Beach Brief">
+  <meta name="twitter:description" content="Check the wind, UV, tides and water temperature, then track your beach days in a private calendar on iPhone.">
+  <meta name="twitter:image" content="https://www.nevostruev.com/apps/little-beach/share.jpg">
+  <meta name="twitter:image:alt" content="Little Beach showing sample conditions for Long Beach">
 </head>
 <body>
   <main>
     <header>
-      <img class="icon" src="app-icon.png" alt="Little Beach app icon: a golden sun over ocean-blue waves" width="112" height="112">
+      <img class="icon" src="app-icon.png" alt="Little Beach app icon: a golden sun over ocean-blue waves" width="96" height="96">
       <h1>Little Beach</h1>
       <p class="subtitle">A little weather. A little ocean air.</p>
       <a class="app-store-link" href="https://apps.apple.com/us/app/little-beach/id6835264118">
         <img src="download-on-the-app-store.svg" alt="Download Little Beach on the App Store" width="144" height="48">
       </a>
     </header>
-    <p class="intro">Should I go to the beach?</p>
-    <p>Get a quick beach brief with air and feels-like temperatures, wind, current forecast UV, sunrise and sunset countdowns, nearby buoy water temperatures, tides, and official local weather alerts.</p>
-    <section aria-labelledby="conditions-heading">
-      <h2 id="conditions-heading">The conditions that matter</h2>
-      <p>Use your location or choose a spot on the map. A selected beach is remembered on your device for next time. Conditions refresh about every ten minutes while the app is active. Search beaches and places, switch temperature and distance units independently, and open the original buoy, tide, and alert reports. If a refresh fails, the last weather, buoy, and tide readings stay visible with their original dates. Saved readings also work when reopening the same beach offline. Missing data is clearly marked; failed alert checks remain unavailable.</p>
-      <p>Weather comes from Open-Meteo, with buoy observations, tides, and alerts from NOAA and the National Weather Service. Tide and alert coverage is primarily U.S. coastal locations; buoy coverage varies. Offshore readings can differ from the shoreline.</p>
-      <p>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Values may be rounded or converted to your chosen units. Little Beach uses these forecasts to count down to sunrise and sunset and estimate when UV will rise or fall to 3.</p>
-    </section>
-    <section aria-labelledby="visits-heading">
-      <h2 id="visits-heading">Remember your beach days</h2>
-      <p>Check in once per day, see when you last visited, and edit past visits in the calendar. Check-ins work offline and sync through your Apple iCloud account when available. Each iCloud account and device-only use keeps a separate history. Import or export your dates in Settings. If iCloud backup cannot hold your history, the app keeps it locally and shows a warning so you can export a copy. Visits save dates only, without location or weather.</p>
-    </section>
-    <section aria-labelledby="ai-heading">
-      <h2 id="ai-heading">A little beach wisdom</h2>
-      <p>On supported devices with Apple Intelligence available, a short, playful answer is written on your device using the conditions and your latest recorded visit. Customize its prompt in Settings. A classic answer is available when AI cannot run.</p>
-      <p>AI can make mistakes, including about dangerous conditions. Follow official alerts, lifeguards, and beach closures. The answer is not safety advice, and the app does not include beach closures or water-quality notices.</p>
-    </section>
-    <aside class="note" aria-label="Privacy">
-      <p><strong>No app account, ads, tracking, or cloud AI.</strong><br>Weather requests send your selected coordinates to data providers, which may retain technical request logs. Your check-in history stays on your devices and in your private Apple iCloud storage when available. <a href="privacy.html">Read the privacy policy</a>.</p>
+    <p class="intro"><strong>Should I go to the beach?</strong> Check the wind, UV, water temperature and tides before you head out. When you arrive, tap Check In to remember the day.</p>
+    <div class="gallery">
+      <figure>
+        <a href="brief.jpg"><img src="brief.jpg" width="660" height="1434" alt="Beach brief for Long Beach with sample temperatures, UV and time until sunset"></a>
+        <figcaption>Today’s beach brief</figcaption>
+      </figure>
+      <figure>
+        <a href="calendar.jpg"><img src="calendar.jpg" width="660" height="1434" alt="December calendar with five beach visits marked in blue"></a>
+        <figcaption>Your beach days</figcaption>
+      </figure>
+    </div>
+    <h2>When was your last beach day?</h2>
+    <p>See how long it’s been since your last visit. Open the calendar to count your beach days this month or add a day you missed. Check-ins work offline and sync through your private iCloud account when available. Each visit saves just the date.</p>
+    <h2>Pick a spot on the map</h2>
+    <p>Search for a beach or use your current location. See how warm it feels, when the sun sets and when UV is expected to reach 3. Open the original buoy, tide and weather alert reports for details.</p>
+    <h2>A little beach wisdom</h2>
+    <p>On supported iPhones, Apple Intelligence writes a playful answer based on the conditions and your last visit. You can customize the prompt in Settings. A classic answer is available without AI.</p>
+    <p>AI can make mistakes. Follow official alerts, lifeguards and beach closures. The answer is not safety advice. Little Beach doesn’t show closures or water-quality notices.</p>
+    <aside class="note">
+      <p><strong>No app account, ads, tracking or cloud AI.</strong><br>Weather providers receive the coordinates you choose and may keep request logs. <a href="privacy.html">Read the privacy policy</a>.</p>
     </aside>
-    <section aria-labelledby="requirements-heading">
-      <h2 id="requirements-heading">Made for iPhone</h2>
-      <p>Requires iOS 17 or later. On-device AI requires iOS 26 or later, an eligible device, and available Apple Intelligence. Live conditions need an internet connection; check-ins remain available offline.</p>
+    <h2>Made for iPhone</h2>
+    <p>Requires iOS 17 or later. On-device AI requires iOS 26 or later and an eligible iPhone with Apple Intelligence available.</p>
+    <section id="support">
+      <h2>Questions and support</h2>
+      <details>
+        <summary>Can I use Little Beach without location access?</summary>
+        <p>Yes. Open Settings → Change location, search for a beach or move the pin, then close the map. The app remembers that spot for next time.</p>
+      </details>
+      <details>
+        <summary>Why are some readings missing?</summary>
+        <p>NOAA tides and National Weather Service alerts mainly cover US coastal locations. Water temperature depends on nearby NOAA buoys. Offshore readings can differ from conditions at the shore.</p>
+      </details>
+      <details>
+        <summary>What works offline?</summary>
+        <p>You can check in and edit your calendar. For the same beach, saved weather, buoy and tide readings show their original dates. Live updates and alerts need a connection.</p>
+      </details>
+      <p>For help or privacy requests, email <a href="mailto:little-weather@nevostruev.com">little-weather@nevostruev.com</a>. Sharing location or check-in details is optional.</p>
     </section>
-    <p>You can rate Little Beach from Settings. After you have used the app for a while, it may also offer Apple’s optional rating prompt after a check-in. Rating-request timing stays on your device.</p>
-    <section id="support" aria-labelledby="support-heading">
-      <h2 id="support-heading">Contact and support</h2>
-      <p>For questions, help, or privacy requests, email <a href="mailto:little-weather@nevostruev.com">little-weather@nevostruev.com</a>. Describe the issue; share location or check-in information only if you want to.</p>
-    </section>
+    <p class="meta">Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Values may be rounded or converted to your chosen units. Little Beach uses these forecasts to count down to sunrise and sunset and estimate when UV will rise or fall to 3.</p>
     <footer>
       <nav aria-label="Footer">
-        <a href="index.html">About Little Beach</a>
         <a href="privacy.html">Privacy policy</a>
-        <a href="mailto:little-weather@nevostruev.com">Contact &amp; support</a>
+        <a href="#support">Contact &amp; support</a>
       </nav>
       <p>Little Beach by Ivan Nevostruev</p>
     </footer>
