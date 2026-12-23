@@ -8,6 +8,12 @@
   --tint: #ffead2;
   --rule: #cfddda;
 }
+:root.list {
+  color: #183c3b;
+  background: #f4f8fb;
+  --accent: #09665e;
+  --tint: #e3f2ee;
+}
 :root.solver {
   color: #211b3e;
   background: #faf9ff;
@@ -24,6 +30,12 @@
     --muted: #bdd5d2;
     --tint: #343328;
     --rule: #395357;
+  }
+  :root.list {
+    color: #eaf8f4;
+    background: #102426;
+    --accent: #86ead7;
+    --tint: #1b3b39;
   }
   :root.solver {
     color: #f6f2ff;
