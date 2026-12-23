@@ -1,64 +1,81 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="list">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Little List: Grocery Planner</title>
-  <meta name="description" content="Organize groceries in lists with Little List for iPhone. Add items, keep notes, and manage lists offline. Lists stay on your device by default.">
+  <title>Little List — Grocery Planner for iPhone</title>
+  <meta name="description" content="Keep a grocery list for each store, check off items offline and share a list with family or friends on iPhone.">
+  <link rel="canonical" href="https://www.nevostruev.com/apps/little-list/">
   <link rel="icon" type="image/png" href="app-icon.png">
-  <style>
-    :root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #183c3b; background: #f4f8fb; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-size: 1rem; line-height: 1.65; }
-    main { max-width: 720px; margin: 0 auto; padding: 64px 24px 40px; }
-    header { margin-bottom: 36px; }
-    .icon { display: block; width: 112px; height: 112px; border-radius: 25px; margin-bottom: 24px; }
-    h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.15; letter-spacing: -0.035em; margin: 0 0 12px; }
-    h2 { font-size: 1.2rem; line-height: 1.35; margin: 28px 0 8px; }
-    p { margin: 0 0 16px; }
-    .subtitle { font-size: 1.25rem; color: #456461; }
-    .intro { font-size: 1.125rem; }
-    .note { background: #e3f2ee; border-radius: 16px; padding: 20px 24px; margin: 28px 0; }
-    .note p:last-child { margin-bottom: 0; }
-    a { color: #09665e; text-underline-offset: 0.2em; overflow-wrap: anywhere; }
-    a:hover { color: #03443f; }
-    a:focus-visible { outline: 3px solid #09665e; outline-offset: 4px; border-radius: 2px; }
-    .meta, footer { color: #526763; font-size: 0.9375rem; }
-    footer { border-top: 1px solid #cfddda; margin-top: 40px; padding-top: 20px; }
-    nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 12px; }
-    @media (max-width: 480px) { main { padding-top: 36px; } }
-  </style>
+  <link rel="stylesheet" href="../little-pages.css">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.nevostruev.com/apps/little-list/">
+  <meta property="og:title" content="Little List — Grocery Planner for iPhone">
+  <meta property="og:description" content="Keep a grocery list for each store, check off items offline and share a list with family or friends on iPhone.">
+  <meta property="og:image" content="https://www.nevostruev.com/apps/little-list/share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Little List showing a grocery checklist on iPhone">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Little List — Grocery Planner for iPhone">
+  <meta name="twitter:description" content="Keep a grocery list for each store, check off items offline and share a list with family or friends on iPhone.">
+  <meta name="twitter:image" content="https://www.nevostruev.com/apps/little-list/share.jpg">
+  <meta name="twitter:image:alt" content="Little List showing a grocery checklist on iPhone">
 </head>
 <body>
   <main>
     <header>
-      <img class="icon" src="app-icon.png" alt="Little List app icon showing stacked lists with a teal checkmark and an orange carrot" width="112" height="112">
+      <img class="icon" src="app-icon.png" alt="Little List" width="96" height="96">
       <h1>Little List</h1>
-      <p class="subtitle">Grocery Planner for iPhone</p>
+      <p class="subtitle">A little less to remember.</p>
     </header>
-    <p class="intro">A little less to remember on your grocery trips.</p>
-    <p>Keep a separate list for each shopping trip or destination. Quickly add what you need, check off what you buy, and pick up where you left off.</p>
-    <section aria-labelledby="lists-heading">
-      <h2 id="lists-heading">Your shopping, organized</h2>
-      <p>Swipe between color-coded lists or tap Lists to jump to one. In wide view on iPhone Duo, you can scroll two lists side by side and add items to either one. Tap a list title to change its name, color, or sharing settings. Paste several items at once and add notes. Sort To buy items manually or by name. Browse bought items newest first under Today, Yesterday, Earlier this week, Last week, and Older. Move items between lists, clear bought items, and choose which lists count toward the app icon badge.</p>
-      <p>Copy the current list, all lists, or selected lists as a Markdown checklist with notes, or use Print to open a printable checklist in the system print preview. Both use your selected sort order and grocery grouping, and you choose whether to include bought items.</p>
-    </section>
-    <section aria-labelledby="ai-heading">
-      <h2 id="ai-heading">A little personality for your lists</h2>
-      <p>On-device AI can add an emoji to item names and assign grocery groups. Both run automatically for new items and name changes, with separate switches and customizable prompts in Settings. Choose “Update Names &amp; Groups” from the … menu to update every list, including bought items, or retry failed AI updates—even when automation is off. Show groups from the sort menu while automatic group assignment is on; turning it off hides groups and disables the grouping menu. Original names stay editable, and your lists remain usable when AI is unavailable. AI requires iOS 26 or later with Apple Intelligence available.</p>
-    </section>
-    <section aria-labelledby="shortcuts-heading">
-      <h2 id="shortcuts-heading">Your lists, one shortcut away</h2>
-      <p>Use Siri and Shortcuts to add items, see what’s left, and mark purchases bought. Build your own shortcuts to create a list, open a list, or export Markdown to another action. Choose a list for each action; new lists follow your default backup setting.</p>
-    </section>
-    <aside class="note" aria-label="Privacy">
-      <p><strong>No Little List account required.</strong><br>Lists stay on your device by default and work offline. For each list, choose private iCloud backup, individual invitations, or a reusable link that lets anyone with the link and an iCloud account join and edit. Shared lists include item activity. Open editors preserve received changes to fields you have not edited and flag conflicting edits for review. AI runs on your iPhone.</p>
-      <p>Enable “Backup to iCloud by Default” for new lists; existing lists keep their settings. Your iCloud lists are found automatically when you open the app. Pull down on a backed-up or shared list to refresh it. Offline edits sync when a connection is available.</p>
+    <p class="intro">Keep a grocery list for each store, share a shopping trip with someone else or plan a picnic. Check things off as you shop, even without a signal.</p>
+    <div class="gallery">
+      <figure>
+        <a href="groceries.jpg"><img src="groceries.jpg" width="660" height="1434" alt="Groceries with fresh produce and bread to buy, and eggs and milk already bought"></a>
+        <figcaption>Check off groceries</figcaption>
+      </figure>
+      <figure>
+        <a href="lists.jpg"><img src="lists.jpg" width="660" height="1434" alt="Color-coded lists for groceries, the farmers market, the bakery and a weekend picnic"></a>
+        <figcaption>Switch between lists</figcaption>
+      </figure>
+    </div>
+    <h2>From the kitchen to the store</h2>
+    <p>Paste several items at once or ask Siri to add one as you run out. Add a note for the brand or quantity. Swipe between lists and look back at what you bought last week.</p>
+    <h2>Shop together</h2>
+    <p>Invite someone to a single list and see who added each item or checked it off. Your other lists stay private unless you share them too. Offline edits sync when you reconnect.</p>
+    <h2>Organize groceries by aisle</h2>
+    <p>Arrange your list in the order you walk the aisles. On supported iPhones, Apple Intelligence can group similar groceries and add emoji to names. You can turn either feature off in Settings.</p>
+    <aside class="note">
+      <p><strong>Lists stay on your iPhone by default.</strong> Choose private iCloud backup or sharing for each list. No Little List account, ads or tracking. <a href="privacy.html">Read the privacy policy</a>.</p>
     </aside>
+    <h2>Made for iPhone</h2>
+    <p>Requires iOS 17 or later. AI features run on your device and require iOS 26 or later with Apple Intelligence available.</p>
+    <section id="support">
+      <h2>Questions and support</h2>
+      <details>
+        <summary>How do I share a list with just one person?</summary>
+        <p>Tap the list title, open Sync &amp; Sharing and choose Invite Only. Invite the person you want to shop with. Both of you need iCloud accounts. Anyone with Link lets anyone with the link and an iCloud account join and edit, even if the link was forwarded.</p>
+      </details>
+      <details>
+        <summary>How do I get my lists on a new iPhone?</summary>
+        <p>Before switching phones, choose Back Up to iCloud for each local list you want to keep and let it sync. Open Little List on the new phone with the same Apple account. If a list is missing, try Find My iCloud Lists in Settings.</p>
+      </details>
+      <details>
+        <summary>What can I do with Siri and Shortcuts?</summary>
+        <p>Add items, check what’s left or mark items as bought. You can also build a shortcut to open a favorite list or send a checklist to another app. Unlock your iPhone to run these actions.</p>
+      </details>
+      <details>
+        <summary>Can I print a checklist?</summary>
+        <p>Open Export, select the lists you want and choose whether to include bought items. Tap Print for a paper checklist or Copy Markdown to paste it into another app.</p>
+      </details>
+      <p>For help or privacy requests, email <a href="mailto:little-list@nevostruev.com">little-list@nevostruev.com</a>.</p>
+    </section>
     <footer>
       <nav aria-label="Footer">
         <a href="privacy.html">Privacy policy</a>
-        <a href="mailto:little-list@nevostruev.com">Contact &amp; support</a>
+        <a href="#support">Contact &amp; support</a>
       </nav>
       <p>Little List by Ivan Nevostruev</p>
     </footer>
