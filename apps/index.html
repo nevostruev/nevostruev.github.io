@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apps by Ivan Nevostruev</title>
+  <meta name="description" content="Explore Little Beach and Little Pour Solver by Ivan Nevostruev and download them on the App Store.">
+  <link rel="canonical" href="https://www.nevostruev.com/apps/">
+  <link rel="stylesheet" href="little-pages.css">
+  <style>
+    ul { list-style: none; padding: 0; }
+    li {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px 24px;
+      padding: 28px 0;
+      border-top: 1px solid var(--rule);
+    }
+    li + li { margin: 0; }
+    .icon { margin: 0; grid-row: span 2; }
+    h2 { margin: 0 0 6px; }
+    h2 a { color: inherit; }
+    li p { margin: 0; color: var(--muted); }
+    .app-store-link { justify-self: start; }
+    @media (max-width: 520px) {
+      li { column-gap: 16px; }
+      .icon { width: 64px; height: 64px; border-radius: 15px; }
+      .app-store-link img { height: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Apps</h1>
+      <p class="subtitle">By <a href="/">Ivan Nevostruev</a></p>
+    </header>
+    <ul role="list">
+      <li>
+        <img class="icon" src="little-beach/app-icon.png" width="96" height="96" alt="">
+        <div>
+          <h2><a href="little-beach/">Little Beach</a></h2>
+          <p>Check the tides, wind, UV and water temperature before you head to the beach. Keep a calendar of your visits.</p>
+        </div>
+        <a class="app-store-link" href="https://apps.apple.com/us/app/little-beach/id6835264118">
+          <img src="little-beach/download-on-the-app-store.svg" alt="Download Little Beach on the App Store" width="144" height="48">
+        </a>
+      </li>
+      <li>
+        <img class="icon" src="little-pour-solver/app-icon.png" width="96" height="96" alt="">
+        <div>
+          <h2><a href="little-pour-solver/">Little Pour Solver</a></h2>
+          <p>Turn a screenshot of a water sort puzzle into a step-by-step guide, or try your own pours.</p>
+        </div>
+        <a class="app-store-link" href="https://apps.apple.com/us/app/little-pour-solver/id6850876614">
+          <img src="little-beach/download-on-the-app-store.svg" alt="Download Little Pour Solver on the App Store" width="144" height="48">
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
