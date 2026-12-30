@@ -2,6 +2,7 @@
 <html lang="en" class="solver">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little Pour Solver — Water Sort Puzzle Helper</title>
   <meta name="description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone, iPad and Android.">
@@ -38,6 +39,7 @@
       .platforms input:checked + label { outline: 2px solid Highlight; }
     }
   </style>
+  <script defer src="../screenshots.js"></script>
 </head>
 <body>
   <main>
@@ -62,17 +64,32 @@
         <figcaption>Original puzzle</figcaption>
       </figure>
       <figure>
-        <a href="solve.jpg"><img src="solve.jpg" width="660" height="1434" alt="Solve points from vial 1 to vial 9 for the first pour"></a>
+        <a href="solve.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="solve-dark.jpg">
+            <img src="solve.jpg" width="660" height="1434" alt="Solve points from vial 1 to vial 9 for the first pour">
+          </picture>
+        </a>
         <figcaption>First move</figcaption>
       </figure>
     </div>
     <div class="gallery android-gallery">
       <figure>
-        <a href="android-welcome.png"><img src="android-welcome.png" width="1080" height="2400" alt="Android start screen with options to choose a screenshot or try a random board"></a>
+        <a href="android-welcome.png">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="android-welcome-dark.png">
+            <img src="android-welcome.png" width="1080" height="2400" alt="Android start screen with options to choose a screenshot or try a random board">
+          </picture>
+        </a>
         <figcaption>Choose a puzzle</figcaption>
       </figure>
       <figure>
-        <a href="android-guide.png"><img src="android-guide.png" width="1080" height="2400" alt="Android guide showing the first pour from vial 1 to vial 9"></a>
+        <a href="android-guide.png">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="android-guide-dark.png">
+            <img src="android-guide.png" width="1080" height="2400" alt="Android guide showing the first pour from vial 1 to vial 9">
+          </picture>
+        </a>
         <figcaption>First move</figcaption>
       </figure>
     </div>

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little Trip — Plan a day out on iPhone</title>
   <meta name="description" content="Save ideas, map today’s stops, compare walking and driving times, and plan together with Little Trip for iPhone.">
@@ -13,6 +14,7 @@
   <meta property="og:description" content="Plan a day out, one stop at a time.">
   <meta property="og:url" content="https://www.nevostruev.com/apps/little-trip/">
   <meta property="og:image" content="https://www.nevostruev.com/apps/little-trip/app-icon.png">
+  <script defer src="../screenshots.js"></script>
 </head>
 <body>
   <main>
@@ -25,11 +27,21 @@
     </header>
     <div class="gallery">
       <figure>
-        <a href="today.jpg"><img src="today.jpg" width="660" height="1434" alt="Today’s stops in San Francisco, starting with the de Young Museum"></a>
+        <a href="today.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="today-dark.jpg">
+            <img src="today.jpg" width="660" height="1434" alt="Today’s stops in San Francisco, starting with the de Young Museum">
+          </picture>
+        </a>
         <figcaption>Plan your stops</figcaption>
       </figure>
       <figure>
-        <a href="map.jpg"><img src="map.jpg" width="660" height="1434" alt="Map of San Francisco with numbered stops and directions to the next place"></a>
+        <a href="map.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="map-dark.jpg">
+            <img src="map.jpg" width="660" height="1434" alt="Map of San Francisco with numbered stops and directions to the next place">
+          </picture>
+        </a>
         <figcaption>See what’s up next</figcaption>
       </figure>
     </div>

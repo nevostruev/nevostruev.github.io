@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little Beach — Your Beach Brief</title>
   <meta name="description" content="Check the wind, UV, tides and water temperature, then track your beach days in a private calendar on iPhone.">
@@ -22,6 +23,7 @@
   <meta name="twitter:description" content="Check the wind, UV, tides and water temperature, then track your beach days in a private calendar on iPhone.">
   <meta name="twitter:image" content="https://www.nevostruev.com/apps/little-beach/share.jpg">
   <meta name="twitter:image:alt" content="Little Beach showing sample conditions for Long Beach">
+  <script defer src="../screenshots.js"></script>
 </head>
 <body>
   <main>
@@ -36,11 +38,21 @@
     <p class="intro"><strong>Should I go to the beach?</strong> Check the wind, UV, water temperature and tides before you head out. When you arrive, tap Check In to remember the day.</p>
     <div class="gallery">
       <figure>
-        <a href="brief.jpg"><img src="brief.jpg" width="660" height="1434" alt="Beach brief for Long Beach with sample temperatures, UV and time until sunset"></a>
+        <a href="brief.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="brief-dark.jpg">
+            <img src="brief.jpg" width="660" height="1434" alt="Beach brief for Capistrano Beach with sample temperatures, UV and time until sunset">
+          </picture>
+        </a>
         <figcaption>Today’s beach brief</figcaption>
       </figure>
       <figure>
-        <a href="calendar.jpg"><img src="calendar.jpg" width="660" height="1434" alt="December calendar with five beach visits marked in blue"></a>
+        <a href="calendar.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="calendar-dark.jpg">
+            <img src="calendar.jpg" width="660" height="1434" alt="December calendar with five beach visits marked in blue">
+          </picture>
+        </a>
         <figcaption>Your beach days</figcaption>
       </figure>
     </div>

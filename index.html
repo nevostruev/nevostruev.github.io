@@ -1,5 +1,6 @@
 <html>
 <head>
+  <meta name="color-scheme" content="light dark">
   <title>nevostruev.com</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -11,6 +12,12 @@
   .links li {list-style-type: none; margin-bottom: 3px;}
   a {text-decoration: none;}
   a:hover {text-decoration: underline;}
+  @media (prefers-color-scheme: dark) {
+    body {background: #10252b; color: #f9f4e7;}
+    .photos img {border-color: #395357;}
+    a {color: #8bdff5;}
+    a:visited {color: #d6baff;}
+  }
   @media (max-width: 600px) {
     .photos li:nth-child(2) {display: none;}
   }

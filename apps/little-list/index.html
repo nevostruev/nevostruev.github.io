@@ -2,6 +2,7 @@
 <html lang="en" class="list">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little List — Grocery Planner for iPhone</title>
   <meta name="description" content="Keep a grocery list for each store, check off items offline and share a list with family or friends on iPhone.">
@@ -22,6 +23,7 @@
   <meta name="twitter:description" content="Keep a grocery list for each store, check off items offline and share a list with family or friends on iPhone.">
   <meta name="twitter:image" content="https://www.nevostruev.com/apps/little-list/share.jpg">
   <meta name="twitter:image:alt" content="Little List showing a grocery checklist on iPhone">
+  <script defer src="../screenshots.js"></script>
 </head>
 <body>
   <main>
@@ -33,11 +35,21 @@
     <p class="intro">Keep a grocery list for each store, share a shopping trip with someone else or plan a picnic. Check things off as you shop, even without a signal.</p>
     <div class="gallery">
       <figure>
-        <a href="groceries.jpg"><img src="groceries.jpg" width="660" height="1434" alt="Groceries with fresh produce and bread to buy, and eggs and milk already bought"></a>
+        <a href="groceries.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="groceries-dark.jpg">
+            <img src="groceries.jpg" width="660" height="1434" alt="Groceries with fresh produce and bread to buy, and eggs and milk already bought">
+          </picture>
+        </a>
         <figcaption>Check off groceries</figcaption>
       </figure>
       <figure>
-        <a href="lists.jpg"><img src="lists.jpg" width="660" height="1434" alt="Color-coded lists for groceries, the farmers market, the bakery and a weekend picnic"></a>
+        <a href="lists.jpg">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="lists-dark.jpg">
+            <img src="lists.jpg" width="660" height="1434" alt="Color-coded lists for groceries, the farmers market, the bakery and a weekend picnic">
+          </picture>
+        </a>
         <figcaption>Switch between lists</figcaption>
       </figure>
     </div>

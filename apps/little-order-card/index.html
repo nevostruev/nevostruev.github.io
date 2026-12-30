@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little Order Card — Your usual bakery order</title>
   <meta name="description" content="Save your usual order on iPhone, gather everyone’s requests and show one clear list at the bakery counter.">
@@ -13,6 +14,7 @@
   <meta property="og:description" content="Everyone’s bakery order on one iPhone, ready to show the cashier.">
   <meta property="og:url" content="https://www.nevostruev.com/apps/little-order-card/">
   <meta property="og:image" content="https://www.nevostruev.com/apps/little-order-card/app-icon.png">
+  <script defer src="../screenshots.js"></script>
 </head>
 <body>
   <main>
@@ -25,7 +27,12 @@
     </header>
     <div class="gallery">
       <figure>
-        <a href="my-order.png"><img src="my-order.png" width="1206" height="2622" alt="My order with quantity controls for six cheese rolls, four potato balls and two chicken empanadas"></a>
+        <a href="my-order.png">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="my-order-dark.png">
+            <img src="my-order.png" width="1206" height="2622" alt="My order with quantity controls for six cheese rolls, four potato balls and two chicken empanadas">
+          </picture>
+        </a>
         <figcaption>Adjust your order</figcaption>
       </figure>
       <figure>
