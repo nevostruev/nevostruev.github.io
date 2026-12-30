@@ -29,7 +29,7 @@
     <header>
       <a href="./">Little List</a>
       <h1>Privacy policy</h1>
-      <p class="meta">Effective December 29, 2026</p>
+      <p class="meta">Effective December 30, 2026</p>
     </header>
     <aside class="note">
       <h2>Your privacy at a glance</h2>
@@ -54,7 +54,7 @@
     <h2 id="sharing">Optional iCloud device sync and sharing</h2>
     <p>In “Sync &amp; Sharing,” choose Local, Back Up to iCloud, or Anyone with Link for each list. Back Up to iCloud keeps a private copy in sync across devices using the same Apple account. It does not keep separate versions.</p>
     <p>Only the owner can enable link sharing. Selecting Anyone with Link opens the sharing options. Tap Create Link to allow anyone who has the link and an iCloud account to join and edit, including people who receive a forwarded link. When you open a new shared list, you can join or cancel.</p>
-    <p>At startup and when returning to the foreground, the app checks your Apple iCloud account and downloads lists already backed up there or shared with you, including on a new installation. You can also run this check with “Find iCloud Lists” in Settings. Discovery does not enroll or upload existing local lists. Backup and sharing require an iCloud account. Lists in Local mode are not uploaded.</p>
+    <p>At startup and when returning to the foreground, the app checks your Apple iCloud account and downloads lists already backed up there or joined through a public link, including on a new installation. You can also run this check with “Find iCloud Lists” in Settings. Discovery does not enroll or upload existing local lists. Backup and sharing require an iCloud account. Lists in Local mode are not uploaded.</p>
 
     <h2>What iCloud stores</h2>
     <p>Backup and shared records include the list title and creation date, original item names, notes, bought status and timestamps, and activity identifying who added, changed, bought, reopened, or deleted an item. Existing bought items and notes are included. Activity records include an iCloud user identifier and a display name. Private backups use your private iCloud database. Sharing a link keeps the records in CloudKit private and shared zones.</p>
@@ -75,7 +75,7 @@
 
     <h2>Managing reusable links</h2>
     <p>Share Link opens the system share sheet. Copy Link puts the same CloudKit URL on the system clipboard. You choose where to send it. The link has no automatic expiration. You cannot remove individual members while the link is active. Previously sent links may work again if you enable sharing again on the same iCloud list.</p>
-    <p>Lists shared with individual people in older versions keep their existing access. Choosing Enable Link Sharing asks the owner to confirm before removing those participants and pending invitations. Those people must rejoin using the link. Downloaded or exported copies may remain.</p>
+    <p>Little List no longer accepts individual invitations. Sync pauses for older invite-only lists. Existing copies and pending edits stay on the device. Owners can recover their list from iCloud on a new device. Pausing sync does not revoke existing iCloud access. If the owner chooses Anyone with Link and taps Create Link, the app asks for confirmation before removing participants and pending invitations. Participants must rejoin using the link. Downloaded or exported copies may remain.</p>
 
     <h2>Editing a shared list</h2>
     <p>Item and list editors retain received shared changes to fields you have not edited. If your edits conflict with a newer received item name, note, or list title, saving asks you to cancel and reopen the editor to review the current values. Moving an item from its editor uses the same checks. This does not change which list fields are stored in iCloud or shared with participants.</p>
