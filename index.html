@@ -1,49 +1,83 @@
-<html>
-<head>
-  <meta name="color-scheme" content="light dark">
-  <title>nevostruev.com</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-  <style type="text/css">
-  body {font-family: Verdana, Arial, Helvetica, sans-serif; padding: 0; margin: 0}
-  .photos {margin: 20px; padding: 0}
-  .photos li {display: inline; list-style-type: none; margin-right: 20px;}
-  .photos img {width: 200px; height: 200px; border: 2px solid #ccc;}
-  .links li {list-style-type: none; margin-bottom: 3px;}
-  a {text-decoration: none;}
-  a:hover {text-decoration: underline;}
-  @media (prefers-color-scheme: dark) {
-    body {background: #10252b; color: #f9f4e7;}
-    .photos img {border-color: #395357;}
-    a {color: #8bdff5;}
-    a:visited {color: #d6baff;}
-  }
-  @media (max-width: 600px) {
-    .photos li:nth-child(2) {display: none;}
-  }
-  @media (max-width: 730px) {
-    .photos li:nth-child(3) {display: none;}
-  }
-  </style>
-</head>
-<body>
-  <ul class="photos">
-    <li><img src="img/photo1.jpg"></li>
-    <li><img src="img/photo2.jpg"></li>
-    <li><img src="img/photo3.jpg"></li>
-  </ul>
-  <ul class="links">
-    <li><a href="/apps/">Apps</a></li>
-    <li><a href="https://stackoverflow.com/users/93988/ivan-nevostruev">StackOverflow</a></li>
-    <li><a href="https://github.com/nevostruev">GitHub</a></li>
-    <li><a href="https://www.linkedin.com/in/nevostruev">LinkedIn</a></li>
-    <li><a href="https://threads.net/@halyava">Threads</a></li>
-    <li><a href="https://twitter.com/halyava">Twitter</a></li>
-    <li><a href="https://www.instagram.com/halyava">Instagram</a></li>
-    <li><a href="https://www.facebook.com/nevostruev">Facebook</a></li>
-    <li><a href="http://habrahabr.ru/users/nevostruev/">Хабрахабр</a></li>
-  </ul>
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Ivan Nevostruev</title>
+    <link rel="canonical" href="https://www.nevostruev.com/">
+    <link rel="stylesheet" href="/apps/little-pages.css">
+    <style>
+      main {max-width: 890px; padding:clamp(36px,8vh,96px) 30px}
+      header {display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:52px}
+      h1 {font-size:clamp(2.9rem,6vw,4.5rem);line-height:1;letter-spacing:-.06em;margin:0 0 18px}
+      header p {font-size:1.2rem;color:var(--muted);margin:0}
+      svg {width:32%;height:auto;flex:none}
+      h2 {margin:0;font-size:1.42rem;letter-spacing:-.03em}
+      section {margin-bottom:42px}
+      section > div {display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+      a {display:flex;align-items:center;text-decoration:none;font-weight:550;gap:8px}
+      a:hover {text-decoration:underline}
+      nav {display:grid;grid-template-columns:1fr 1fr;gap:18px}
+      nav a {border-radius:18px;padding:20px;gap:16px;background:#e6efea;color:inherit;font-size:1.12rem;line-height:1.35}
+      nav a + a {background:#edeaf7}
+      nav img {width:62px;border-radius:14px}
+      small {display:block;font-size:.9rem;color:var(--muted);font-weight:400;margin-top:4px}
+      ul {list-style:none;display:grid;grid-template-columns:1fr 1fr;padding:0;gap:0 36px;margin:16px 0 0}
+      li + li {margin:0}
+      li a {border-top:1px solid var(--rule);justify-content:space-between;padding:13px 0;color:inherit}
+      li span {color:var(--accent);font-size:1.12rem}
+      @media(prefers-color-scheme:dark){nav a{background:#183b40} nav a+a{background:#2b3046}}
+      @media(max-width:740px){
+        main {padding:36px 20px}
+        header {margin-bottom:36px;gap:6px}
+        h1 {font-size:clamp(1.8rem,8.6vw,3.6rem);margin-bottom:12px}
+        header p {font-size:1rem}
+        nav {grid-template-columns:1fr;gap:10px}
+        nav a {padding:14px;font-size:1.05rem}
+        nav img {width:50px;border-radius:12px}
+        section {margin-bottom:32px}
+        ul {gap:0 22px;font-size:.925rem}
+        li a {gap:2px}
+      }
+      @media(max-width:360px){ul{grid-template-columns:1fr}}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div><h1>Ivan<br>Nevostruev</h1><p>Software developer</p></div>
+        <svg viewBox="0 0 264 180" aria-hidden="true">
+          <clipPath id="window"><rect y="4" width="264" height="172" rx="86"/></clipPath>
+          <g clip-path="url(#window)">
+            <path fill="#ffdfaf" d="M0 0H264V180H0z"/>
+            <circle cx="166" cy="65" r="41" fill="#fa672e"/>
+            <path fill="#51b9ae" d="M0 104L77 44L149 111L230 69L264 83V180H0Z"/>
+            <path fill="#09676b" d="M0 75L109 123L264 51V180H0Z"/>
+            <path fill="#113e47" d="M0 94Q68 91 144 126T264 125V180H0Z"/>
+            <path fill="#80dbca" d="M0 135Q63 111 134 139T264 139V180H0Z"/>
+            <path fill="#14797b" d="M0 160Q62 128 134 158T264 153V180H0Z"/>
+          </g>
+        </svg>
+      </header>
+      <section><div><h2>Apps</h2><a href="/apps/">View all <span aria-hidden="true">→</span></a></div>
+        <nav aria-label="Featured apps">
+          <a href="/apps/little-beach/"><img src="/apps/little-beach/app-icon.png" alt=""><span>Little Beach<small>Tides and beach weather</small></span></a>
+          <a href="/apps/little-pour-solver/"><img src="/apps/little-pour-solver/app-icon.png" alt=""><span>Little Pour Solver<small>Water sort puzzle guides</small></span></a>
+        </nav>
+      </section>
+      <h2>Elsewhere</h2>
+      <ul role="list">
+        <li><a href="https://github.com/nevostruev">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.linkedin.com/in/nevostruev">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://stackoverflow.com/users/93988/ivan-nevostruev">Stack Overflow <span aria-hidden="true">↗</span></a></li>
+        <li><a href="http://habrahabr.ru/users/nevostruev/">Хабрахабр <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://threads.net/@halyava">Threads <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://twitter.com/halyava">Twitter <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.instagram.com/halyava">Instagram <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.facebook.com/nevostruev">Facebook <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </main>
   <script>
     (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
     (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
