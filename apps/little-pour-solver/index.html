@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Little Pour Solver — Water Sort Puzzle Helper</title>
-  <meta name="description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone and iPad.">
+  <meta name="description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone, iPad and Android.">
   <link rel="canonical" href="https://www.nevostruev.com/apps/little-pour-solver/">
   <link rel="icon" type="image/png" href="app-icon.png">
   <link rel="stylesheet" href="../little-pages.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.nevostruev.com/apps/little-pour-solver/">
   <meta property="og:title" content="Little Pour Solver — Water Sort Puzzle Helper">
-  <meta property="og:description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone and iPad.">
+  <meta property="og:description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone, iPad and Android.">
   <meta property="og:image" content="https://www.nevostruev.com/apps/little-pour-solver/share.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -19,9 +19,25 @@
   <meta property="og:image:alt" content="Little Pour Solver showing the first move in a water sort puzzle">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Little Pour Solver — Water Sort Puzzle Helper">
-  <meta name="twitter:description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone and iPad.">
+  <meta name="twitter:description" content="Turn a screenshot into a step-by-step water sort guide. Try your own pours, explore hidden colors and share a PDF on iPhone, iPad and Android.">
   <meta name="twitter:image" content="https://www.nevostruev.com/apps/little-pour-solver/share.jpg">
   <meta name="twitter:image:alt" content="Little Pour Solver showing the first move in a water sort puzzle">
+  <style>
+    .platforms { display: flex; width: fit-content; margin: 24px auto 0; padding: 4px; border-radius: 2em; background: var(--tint); }
+    .platforms input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+    .platforms label { min-width: 6em; padding: 9px 16px; text-align: center; font-weight: 600; border-radius: 2em; cursor: pointer; }
+    .platforms input:checked + label { background: var(--accent); color: #faf9ff; }
+    .platforms input:focus-visible + label { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .android-gallery { display: none; }
+    .platforms:has(#android:checked) ~ .ios-gallery { display: none; }
+    .platforms:has(#android:checked) ~ .android-gallery { display: grid; }
+    @media (prefers-color-scheme: dark) {
+      .platforms input:checked + label { color: #19152c; }
+    }
+    @media (forced-colors: active) {
+      .platforms input:checked + label { outline: 2px solid Highlight; }
+    }
+  </style>
 </head>
 <body>
   <main>
@@ -34,7 +50,13 @@
       </a>
     </header>
     <p class="intro">Turn a water sort screenshot into a step-by-step guide. Try moves in Little Pour Solver without losing your place in the game.</p>
-    <div class="gallery">
+    <div class="platforms" role="radiogroup" aria-label="Screenshot platform">
+      <input id="ios" type="radio" name="platform" autocomplete="off" checked>
+      <label for="ios">iOS</label>
+      <input id="android" type="radio" name="platform" autocomplete="off">
+      <label for="android">Android</label>
+    </div>
+    <div class="gallery ios-gallery">
       <figure class="board">
         <a href="board.png"><img src="board.png" width="540" height="540" alt="Original puzzle with eight mixed vials and two empty ones"></a>
         <figcaption>Original puzzle</figcaption>
@@ -44,7 +66,17 @@
         <figcaption>First move</figcaption>
       </figure>
     </div>
-    <p>Choose a screenshot from Photos or Files, paste it, or share it directly to Little Pour Solver. Check the colors against the original and tap a layer in Edit to correct it.</p>
+    <div class="gallery android-gallery">
+      <figure>
+        <a href="android-welcome.png"><img src="android-welcome.png" width="1080" height="2400" alt="Android start screen with options to choose a screenshot or try a random board"></a>
+        <figcaption>Choose a puzzle</figcaption>
+      </figure>
+      <figure>
+        <a href="android-guide.png"><img src="android-guide.png" width="1080" height="2400" alt="Android guide showing the first pour from vial 1 to vial 9"></a>
+        <figcaption>First move</figcaption>
+      </figure>
+    </div>
+    <p>Choose a screenshot on your device. On iOS, you can also paste it or share it directly to Little Pour Solver. Check the colors against the original and tap a layer in Edit to correct it.</p>
     <h2>Solve</h2>
     <p>Follow the arrow from the gold number to the green one. Swipe through the guide at your own pace and make the moves in your game. Export a PDF to keep the steps you’ve taken and the route ahead.</p>
     <h2>Explore</h2>
@@ -55,11 +87,11 @@
       <p><strong>Recognition and solving run on your device.</strong> No app account, ads or tracking. <a href="privacy.html">Read the privacy policy</a>.</p>
     </aside>
     <h2>Free play and lifetime access</h2>
-    <p>On iPhone and iPad with iOS or iPadOS 17 or later, you can choose how to play.</p>
+    <p>Little Pour Solver runs on iOS and iPadOS 17 or later. The Android version is called Sorting Reagent Solver on Google Play.</p>
     <ul>
       <li><strong>Free play</strong> includes importing, editing and manual pours.</li>
       <li><strong>Free trial</strong> starts when you confirm it in Solve or Explore. It ends after 7 days or 5 attempts on this device, whichever comes first. Each new Solve or Explore counts even if it finds no solution. Canceled searches don’t count. There’s no automatic charge.</li>
-      <li><strong>Lifetime access</strong> unlocks unlimited guides and Play hints with one purchase. The US price is $9.99. The App Store shows your local price.</li>
+      <li><strong>Lifetime access</strong> unlocks unlimited guides and Play hints with one purchase. The US price is $9.99. Your app store shows the local price.</li>
     </ul>
     <p>The separate Mac app includes unlimited guides and hints for free.</p>
     <section id="support">
