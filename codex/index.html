@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+    <title>Open a Codex thread</title>
+    <style>
+      :root { color-scheme:light dark; font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+        color:#193b43; background:#faf7f0; --muted:#456461; --button:#1f6e87; --label:white }
+      @media (prefers-color-scheme:dark) {
+        :root { color:#f9f4e7; background:#10252b; --muted:#bdd5d2; --button:#8bdff5; --label:#10252b }
+      }
+      body { margin:0; display:grid; min-height:100svh; place-items:center }
+      main { width:min(26rem,86vw); padding:2rem 0 }
+      h1 { font-size:clamp(2rem,8vw,2.6rem); line-height:1.1; letter-spacing:-.05em; margin:0 }
+      p { color:var(--muted); margin:1rem 0 }
+      a { display:block; padding:.85rem; background:var(--button); color:var(--label); text-align:center;
+        font-weight:600; text-decoration:none; border-radius:14px; margin:1.5rem 0 }
+      [hidden] { display:none }
+    </style>
+    <script defer src="./open.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Open a Codex thread</h1>
+      <p id="missing">Open the full link from your notification. It needs a thread ID after the #.</p>
+      <noscript>Enable JavaScript to open the app.</noscript>
+      <section id="ready" hidden>
+        <p>If the app didn’t open automatically, tap below.</p>
+        <a id="open">Open in Codex</a>
+        <p>On iPhone, you can also open ChatGPT, select Codex or Remote, then choose your Mac and the conversation.</p>
+      </section>
+    </main>
+  </body>
+</html>
