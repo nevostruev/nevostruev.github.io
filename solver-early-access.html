@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" class="solver">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Solver · Android early access and iOS download</title>
+  <meta name="description" content="Join early access for Sorting Reagent Solver on Android or download Little Pour Solver for iPhone and iPad.">
+  <link rel="canonical" href="https://www.nevostruev.com/solver-early-access.html">
+  <link rel="icon" href="apps/little-pour-solver/app-icon.png">
+  <link rel="stylesheet" href="apps/little-pages.css">
+  <meta property="og:image" content="https://www.nevostruev.com/apps/little-pour-solver/share.jpg">
+  <script>
+    const root = document.documentElement;
+    const choices = { language: ['en', 'ru'], platform: ['android', 'ios'] };
+    function preference(key, fallback) {
+      try {
+        const saved = localStorage.getItem('solver.access.' + key);
+        if (choices[key].includes(saved)) return saved;
+      } catch { /* Storage may be disabled. */ }
+      return fallback;
+    }
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+    const language = languages.map(tag => tag.toLowerCase().split('-')[0])
+      .find(code => choices.language.includes(code));
+    const appleMobile = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+      (/Macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    root.lang = preference('language', language || 'en');
+    root.dataset.platform = preference('platform', appleMobile ? 'ios' : 'android');
+  </script>
+  <style>
+    :root { --panel: #ebe8f7; --surface: white; --ink: #211b3e; --on-accent: white; }
+    @media (prefers-color-scheme: dark) {
+      :root { --panel: #302a48; --surface: #514969; --ink: #faf9ff; --on-accent: #112923; }
+    }
+    html[lang="en"] [lang="ru"], html[lang="ru"] [lang="en"],
+    [data-platform="android"] .ios, [data-platform="ios"] .android { display: none; }
+    main { max-width: 1030px; padding: 0 clamp(20px, 5vw, 52px); }
+    header, footer, .brand, .switch, .primary { display: flex; align-items: center; }
+    header, footer { justify-content: space-between; gap: 16px; padding: 24px 0; margin: 0; }
+    header { border-bottom: 1px solid var(--rule); }
+    .brand { gap: 12px; color: inherit; font-size: 1.125rem; font-weight: 700; line-height: 1.2; text-decoration: none; }
+    .brand img { border-radius: 12px; }
+    .switch { padding: 4px; width: fit-content; border-radius: 32px; background: var(--panel); }
+    button { font: inherit; font-size: .9375rem; font-weight: 600; color: var(--muted); cursor: pointer;
+      border: 0; border-radius: 28px; background: transparent; padding: 8px 13px; min-height: 40px; }
+    button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 2px 5px #19152c15; }
+    button:hover { color: var(--ink); }
+    .devices button { min-width: 7em; }
+    article { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center;
+      gap: 5%; padding: clamp(36px, 6vw, 76px) 0; }
+    h1 { font-size: clamp(2.35rem, 4.8vw, 3.35rem); margin: 26px 0 18px; line-height: 1.07; }
+    p, li { line-height: 1.5; }
+    ol { padding: 0; margin: 24px 0; list-style: none; counter-reset: step; }
+    li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; counter-increment: step; }
+    li + li { margin-top: 16px; }
+    li::before { content: counter(step); border-radius: 50%; background: var(--tint); color: var(--accent);
+      font-weight: 700; text-align: center; line-height: 30px; height: 30px; font-size: .9rem; }
+    .primary { gap: 22px; justify-content: center; width: fit-content; padding: 14px 24px; border-radius: 16px;
+      font-weight: 700; text-decoration: none; background: var(--accent); color: var(--on-accent); }
+    .primary::after { content: '↗'; font-size: 1.2em; line-height: 1; }
+    .primary:hover { filter: brightness(1.1); }
+    .meta { margin: 18px 0 0; }
+    .preview { display: grid; place-items: center; position: relative; isolation: isolate; }
+    .preview::before { content: ''; position: absolute; width: 100%; aspect-ratio: 1; border-radius: 50%;
+      background: var(--panel); z-index: -1; }
+    .preview img { display: block; width: clamp(210px, 23vw, 252px); height: auto; border: 6px solid #241f34;
+      border-radius: 13% / 6%; box-shadow: 0 20px 36px -10px #10093842; }
+    @media (max-width: 740px) {
+      article { display: block; padding: 30px 0; }
+      main { max-width: 540px; }
+      header { padding: 16px 0; }
+      .brand { font-size: 1rem; gap: 8px; }
+      .primary { width: 100%; }
+      .preview { margin: 40px auto 8px; max-width: 340px; }
+      footer { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="apps/little-pour-solver/">
+        <img src="apps/little-pour-solver/app-icon.png" alt="" width="46" height="46">
+        <span class="android">Sorting Reagent Solver</span><span class="ios">Little Pour Solver</span>
+      </a>
+      <div class="switch" role="group" aria-label="Language / Язык">
+        <button data-key="language" value="en" aria-label="English">EN</button>
+        <button data-key="language" value="ru" aria-label="Русский">RU</button>
+      </div>
+    </header>
+    <article>
+      <div>
+        <div class="switch devices" role="group" aria-label="Platform / Платформа">
+          <button data-key="platform" value="android">Android</button>
+          <button data-key="platform" value="ios">iOS</button>
+        </div>
+        <div class="android">
+          <div lang="en">
+            <h1>Android early access</h1>
+            <p>Try Sorting Reagent Solver for Android. Turn a water sort puzzle screenshot into a step-by-step guide.</p>
+            <ol>
+              <li><span>Sign up with the Google account you use for Google Play.</span></li>
+              <li><span>Check your email for instructions once your account is added to the testing group.</span></li>
+              <li><span>Follow the link in the email to join the test, then install the app from Google Play.</span></li>
+            </ol>
+            <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd5e5Nl64JHd3FlPT923BZAgw2EmovZ6acN-7g97IG9KDdXBg/viewform?usp=pp_url&amp;entry.816095266=English&amp;hl=en">Request early access</a>
+            <p class="meta">Already joined? <a href="https://play.google.com/store/apps/details?id=com.nevostruev.pour">Open Google Play</a></p>
+          </div>
+          <div lang="ru">
+            <h1>Ранний доступ для Android</h1>
+            <p>Попробуйте Sorting Reagent Solver для Android. Загрузите скриншот головоломки с сортировкой жидкостей и получите пошаговое решение.</p>
+            <ol>
+              <li><span>Заполните форму с аккаунта Google, которым пользуетесь в Google Play.</span></li>
+              <li><span>Когда ваш аккаунт добавят в группу тестирования, на почту придёт письмо с инструкциями.</span></li>
+              <li><span>Перейдите по ссылке из письма, подтвердите участие в тестировании и установите приложение из Google Play.</span></li>
+            </ol>
+            <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd5e5Nl64JHd3FlPT923BZAgw2EmovZ6acN-7g97IG9KDdXBg/viewform?usp=pp_url&amp;entry.816095266=Русский&amp;hl=ru">Запросить ранний доступ</a>
+            <p class="meta">Уже участвуете? <a href="https://play.google.com/store/apps/details?id=com.nevostruev.pour">Открыть Google Play</a></p>
+          </div>
+        </div>
+        <div class="ios">
+          <div lang="en">
+            <h1>Little Pour Solver for iOS</h1>
+            <p>Choose a water sort screenshot on your iPhone or iPad and follow the solution one pour at a time.</p>
+            <p>Download the app directly from the App Store. No signup is needed.</p>
+            <p><strong>The app is not yet available in the European Union.</strong></p>
+            <a class="primary" href="https://apps.apple.com/app/id6850876614">View on the App Store</a>
+          </div>
+          <div lang="ru">
+            <h1>Little Pour Solver для iOS</h1>
+            <p>Выберите скриншот головоломки на iPhone или iPad. Приложение покажет, в каком порядке переливать жидкости.</p>
+            <p>Скачайте приложение прямо из App Store. Заполнять форму не нужно.</p>
+            <p><strong>Приложение пока недоступно в странах Евросоюза.</strong></p>
+            <a class="primary" href="https://apps.apple.com/app/id6850876614">Открыть в App Store</a>
+          </div>
+        </div>
+      </div>
+      <div class="preview">
+        <picture class="android">
+          <source media="(prefers-color-scheme: dark)" srcset="apps/little-pour-solver/android-guide-dark.png">
+          <img src="apps/little-pour-solver/android-guide.png" alt="" width="1080" height="2400">
+        </picture>
+        <picture class="ios">
+          <source media="(prefers-color-scheme: dark)" srcset="apps/little-pour-solver/solve-dark.jpg">
+          <img src="apps/little-pour-solver/solve.jpg" alt="" width="660" height="1434">
+        </picture>
+      </div>
+    </article>
+    <footer>
+      <a href="apps/little-pour-solver/"><span lang="en">About the app</span><span lang="ru">О приложении</span></a>
+      <a href="apps/little-pour-solver/privacy.html"><span lang="en">Privacy</span><span lang="ru">Конфиденциальность</span></a>
+    </footer>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll('button[data-key]');
+    function update() {
+      for (const button of buttons) {
+        const current = button.dataset.key === 'language' ? root.lang : root.dataset.platform;
+        button.setAttribute('aria-pressed', String(button.value === current));
+      }
+      const section = document.querySelector('.' + root.dataset.platform + ' [lang="' + root.lang + '"] h1');
+      document.title = section.textContent + (root.dataset.platform === 'android' ? ' · Sorting Reagent Solver' : '');
+    }
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const key = button.dataset.key;
+        if (key === 'language') root.lang = button.value;
+        else root.dataset.platform = button.value;
+        update();
+        try { localStorage.setItem('solver.access.' + key, button.value); } catch { /* Session only. */ }
+      });
+    }
+    update();
+  </script>
+</body>
+</html>
