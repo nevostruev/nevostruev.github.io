@@ -26,7 +26,7 @@
     const appleMobile = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
       (/Macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
     root.lang = preference('language', language || 'en');
-    root.dataset.platform = preference('platform', appleMobile ? 'ios' : 'android');
+    root.dataset.platform = window.location.hash === '#android' ? 'android' : preference('platform', appleMobile ? 'ios' : 'android');
   </script>
   <style>
     :root { --panel: #ebe8f7; --surface: white; --ink: #211b3e; --on-accent: white; }
@@ -53,6 +53,7 @@
     p, li { line-height: 1.5; }
     ol { padding: 0; margin: 24px 0; list-style: none; counter-reset: step; }
     li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; counter-increment: step; }
+    li a { font-weight: 700; }
     li + li { margin-top: 16px; }
     li::before { content: counter(step); border-radius: 50%; background: var(--tint); color: var(--accent);
       font-weight: 700; text-align: center; line-height: 30px; height: 30px; font-size: .9rem; }
@@ -99,24 +100,24 @@
           <div lang="en">
             <h1>Android early access</h1>
             <p>Try Sorting Reagent Solver for Android. Turn a water sort puzzle screenshot into a step-by-step guide.</p>
+            <p>Use the same Google Play account for all three steps.</p>
             <ol>
-              <li><span>Sign up with the Google account you use for Google Play.</span></li>
-              <li><span>Check your email for instructions once your account is added to the testing group.</span></li>
-              <li><span>Follow the link in the email to join the test, then install the app from Google Play.</span></li>
+              <li><span><a href="https://groups.google.com/g/sorting-reagent-solver-beta" target="_blank" rel="noopener">Join the Google Group</a><br>Select “Join group”, then return here. If the button is missing, <a href="mailto:little-pour-solver@nevostruev.com?subject=Android%20early%20access">request an invitation</a> from your Google Play email address.</span></li>
+              <li><span><a href="https://play.google.com/apps/testing/com.nevostruev.pour" target="_blank" rel="noopener">Join the test on Google Play</a></span></li>
+              <li><span><a href="https://play.google.com/store/apps/details?id=com.nevostruev.pour">Install Sorting Reagent Solver</a></span></li>
             </ol>
-            <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd5e5Nl64JHd3FlPT923BZAgw2EmovZ6acN-7g97IG9KDdXBg/viewform?usp=pp_url&amp;entry.816095266=English&amp;hl=en">Request early access</a>
-            <p class="meta">Already joined? <a href="https://play.google.com/store/apps/details?id=com.nevostruev.pour">Open Google Play</a></p>
+            <p class="meta">New group members receive a promo code by email while supplies last. Membership is checked hourly. You can install the app without a code.</p>
           </div>
           <div lang="ru">
             <h1>Ранний доступ для Android</h1>
             <p>Попробуйте Sorting Reagent Solver для Android. Загрузите скриншот головоломки с сортировкой жидкостей и получите пошаговое решение.</p>
+            <p>Используйте один и тот же аккаунт Google Play на всех трёх шагах.</p>
             <ol>
-              <li><span>Заполните форму с аккаунта Google, которым пользуетесь в Google Play.</span></li>
-              <li><span>Когда ваш аккаунт добавят в группу тестирования, на почту придёт письмо с инструкциями.</span></li>
-              <li><span>Перейдите по ссылке из письма, подтвердите участие в тестировании и установите приложение из Google Play.</span></li>
+              <li><span><a href="https://groups.google.com/g/sorting-reagent-solver-beta" target="_blank" rel="noopener">Вступите в группу Google</a><br>Нажмите «Вступить в группу» и вернитесь на эту страницу. Если кнопки нет, <a href="mailto:little-pour-solver@nevostruev.com?subject=Android%20early%20access">запросите приглашение</a> с адреса, который используете в Google Play.</span></li>
+              <li><span><a href="https://play.google.com/apps/testing/com.nevostruev.pour" target="_blank" rel="noopener">Подтвердите участие в тестировании в Google Play</a></span></li>
+              <li><span><a href="https://play.google.com/store/apps/details?id=com.nevostruev.pour">Установите Sorting Reagent Solver</a></span></li>
             </ol>
-            <a class="primary" href="https://docs.google.com/forms/d/e/1FAIpQLSd5e5Nl64JHd3FlPT923BZAgw2EmovZ6acN-7g97IG9KDdXBg/viewform?usp=pp_url&amp;entry.816095266=Русский&amp;hl=ru">Запросить ранний доступ</a>
-            <p class="meta">Уже участвуете? <a href="https://play.google.com/store/apps/details?id=com.nevostruev.pour">Открыть Google Play</a></p>
+            <p class="meta">Пока есть промокоды, новые участники группы получают их по электронной почте. Состав группы проверяется раз в час. Установить приложение можно и без кода.</p>
           </div>
         </div>
         <div class="ios">
@@ -166,7 +167,10 @@
       button.addEventListener('click', () => {
         const key = button.dataset.key;
         if (key === 'language') root.lang = button.value;
-        else root.dataset.platform = button.value;
+        else {
+          root.dataset.platform = button.value;
+          if (window.location.hash === '#android') history.replaceState(null, '', location.pathname + location.search);
+        }
         update();
         try { localStorage.setItem('solver.access.' + key, button.value); } catch { /* Session only. */ }
       });
